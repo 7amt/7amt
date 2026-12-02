@@ -21,9 +21,6 @@ First-year student at Dokkyo University in Japan. I'm learning Python and using 
 
 A small, unofficial starter lab for running KataGo, an open-source Go AI, based on the v1.18.x releases. It includes a backend guide, annotated example configs, and two Python helper scripts.
 
-### Household Bookkeeping Analyzer (coming soon)
-
-A Python command-line tool that summarizes a household bookkeeping CSV export: totals, category breakdowns, and monthly summaries.
 
 ## Languages
 
