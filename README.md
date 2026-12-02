@@ -28,7 +28,7 @@ A Python command-line tool that summarizes a household bookkeeping CSV export: t
 ## Languages
 
 - Chinese: native
-- Japanese: university study and daily life in Japan
+- Japanese: lived in Japan for 9 years; fluent in everyday life and study
 - English: study
 
 Thanks for stopping by.
